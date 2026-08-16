@@ -1,0 +1,6 @@
+{
+  "name": "Book Store",
+  "description": "An online bookstore featuring books catalog, shopping cart, wishlist, contact form, user login, and secure admin portal for managing books, orders, and user roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
